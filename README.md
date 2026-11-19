@@ -2,6 +2,7 @@
 
 A RESTful Inventory Management API built with **Python and FastAPI** to manage inventory operations efficiently. The project focuses on API development, CRUD operations, and Docker-based deployment.
 
+
 ## 🚀 Features
 
 - Create inventory records
@@ -60,7 +61,7 @@ cd Smart-Inventory-Management-API
 python -m venv .venv
 ```
 
-### 4. Activate virtual environment
+### 4. Activate the virtual environment
 
 Windows:
 
@@ -77,7 +78,7 @@ pip install -r requirements.txt
 ### 6. Run the application
 
 ```bash
-uvicorn app.main:app --reload
+uvicorn app. main: app --reload
 ```
 
 ## 📚 API Documentation
