@@ -12,6 +12,7 @@ A RESTful Inventory Management API built with **Python and FastAPI** to manage i
 - RESTful API architecture
 - Automatic API documentation with Swagger UI
 - Docker support for containerization
+- 
 
 ## 🛠️ Tech Stack
 
