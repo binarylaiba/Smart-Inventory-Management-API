@@ -41,6 +41,40 @@ Smart-Inventory-Management-API/
 └── README.md
 ```
 
+
+## System Architecture
+
+The application follows a layered API architecture:
+
+- **Client Layer:** Sends HTTP requests to the API.
+- **Server Layer:** Uvicorn handles incoming requests.
+- **Application Layer:** FastAPI processes API requests.
+- **Routing Layer:** Routes handle inventory CRUD operations.
+- **Validation Layer:** Schemas validate request and response data.
+- **Model Layer:** Defines inventory data structures.
+- **Deployment Layer:** Docker containerizes the application.
+
+### Architecture Diagram
+
+```mermaid
+flowchart TD
+    A["Client / API Consumer"] --> B["Uvicorn ASGI Server"]
+    C["Swagger UI / ReDoc"] --> B
+
+    subgraph Docker["Docker Container"]
+        B --> D["FastAPI Application"]
+        D --> E["API Routes"]
+        E --> F["Request Validation"]
+        F --> G["Inventory Operations"]
+        G --> H["Response"]
+    end
+
+    H --> A
+    H --> C
+    E -.-> I["Models"]
+    F -.-> J["Schemas"]
+```
+
 *Note: The project structure may vary depending on the actual implementation.*
 
 ## Getting Started
