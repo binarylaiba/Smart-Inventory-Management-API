@@ -1,31 +1,32 @@
 # Smart Inventory Management API
 
-A RESTful Inventory Management API built with **Python and FastAPI** to manage inventory operations efficiently. The project focuses on API development, CRUD operations, and Docker-based deployment.
+A RESTful Inventory Management API built with **Python and FastAPI** to manage inventory records through structured API endpoints. This project demonstrates backend development fundamentals, CRUD operations, API documentation, and containerization using Docker.
 
+## Features
 
-## 🚀 Features
+- **Create Inventory Records:** Add new items to the inventory.
+- **Retrieve Inventory Data:** Fetch inventory records through API endpoints.
+- **Update Inventory Records:** Modify existing item information.
+- **Delete Inventory Records:** Remove inventory entries.
+- **RESTful API Design:** Organized endpoints following REST principles.
+- **Interactive API Documentation:** Automatically generated documentation using Swagger UI and ReDoc.
+- **Docker Support:** Containerize the application for consistent deployment.
 
-- Create inventory records
-- Retrieve inventory data
-- Update existing inventory records
-- Delete inventory records
-- RESTful API architecture
-- Automatic API documentation with Swagger UI
-- Docker support for containerization
-- 
+## Tech Stack
 
-## 🛠️ Tech Stack
+| Technology | Purpose |
+|---|---|
+| Python | Programming language |
+| FastAPI | Backend API framework |
+| Uvicorn | ASGI server |
+| Docker | Application containerization |
+| Swagger UI | Interactive API testing |
+| ReDoc | API documentation |
 
-- **Language:** Python
-- **Framework:** FastAPI
-- **Server:** Uvicorn
-- **Containerization:** Docker
-- **API Testing:** Swagger UI
-
-## 📁 Project Structure
+## Project Structure
 
 ```text
-inventory-management-api/
+Smart-Inventory-Management-API/
 │
 ├── app/
 │   ├── main.py
@@ -40,88 +41,119 @@ inventory-management-api/
 └── README.md
 ```
 
-*Note: Adjust the structure above to match your actual project files.*
+*Note: The project structure may vary depending on the actual implementation.*
 
-## ⚙️ Installation & Setup
+## Getting Started
 
-### 1. Clone the repository
+Follow these steps to run the project locally.
+
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/binarylaiba/Smart-Inventory-Management-API.git
 ```
 
-### 2. Navigate to the project
+### 2. Navigate to the Project Directory
 
 ```bash
 cd Smart-Inventory-Management-API
 ```
 
-### 3. Create a virtual environment
+### 3. Create a Virtual Environment
 
 ```bash
 python -m venv .venv
 ```
 
-### 4. Activate the virtual environment
+### 4. Activate the Virtual Environment
 
-Windows:
+**Windows:**
 
 ```bash
 .venv\Scripts\activate
 ```
 
-### 5. Install dependencies
+**Linux / macOS:**
+
+```bash
+source .venv/bin/activate
+```
+
+### 5. Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 6. Run the application
+### 6. Run the Application
 
 ```bash
-uvicorn app. main: app --reload
+uvicorn app.main:app --reload
 ```
 
-## 📚 API Documentation
+The API will be available at:
 
-Once the application is running, access the interactive API documentation:
+```text
+http://127.0.0.1:8000
+```
 
-**Swagger UI:**
+## API Documentation
 
-http://127.0.0.1:8000/docs
+FastAPI automatically generates interactive API documentation.
 
-**ReDoc:**
+Once the application is running, access:
 
-http://127.0.0.1:8000/redoc
+- **Swagger UI:** http://127.0.0.1:8000/docs
+- **ReDoc:** http://127.0.0.1:8000/redoc
 
-## 🐳 Run with Docker
+Use Swagger UI to explore endpoints, send API requests, and test CRUD operations.
 
-Build the Docker image:
+## Run with Docker
+
+Make sure Docker is installed and running before executing these commands.
+
+### 1. Build the Docker Image
 
 ```bash
-docker build -t inventory-management-api
+docker build -t smart-inventory-api .
 ```
 
-Run the container:
+### 2. Run the Docker Container
 
 ```bash
-docker run -p 8000:8000 inventory-management-api
+docker run -p 8000:8000 smart-inventory-api
 ```
 
-Access the API at:
+The API will be accessible at:
 
+```text
 http://localhost:8000
+```
 
-## 🎯 Project Objective
+### Using Docker Compose
 
-The goal of this project is to develop practical backend development skills by building a RESTful API, implementing CRUD functionality, and learning containerization using Docker.
+If a `docker-compose.yml` file is configured:
 
-## 👩‍💻 Author
+```bash
+docker compose up --build
+```
+
+To stop the containers:
+
+```bash
+docker compose down
+```
+
+## Project Objective
+
+This project was developed to strengthen practical backend development skills through building a RESTful API. It focuses on implementing CRUD operations, designing API endpoints, generating interactive documentation, and exploring Docker-based application deployment.
+
+## Author
 
 **Laiba Mushtaq**
 
-- GitHub: https://github.com/binarylaiba
+- GitHub: [binarylaiba](https://github.com/binarylaiba)
 
 ---
 
-⭐ If you find this project useful, consider giving it a star!
+If you find this project useful, consider giving it a ⭐ on GitHub!
